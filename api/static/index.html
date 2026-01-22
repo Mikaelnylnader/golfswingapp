@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#1a1a2e">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="SwingAI">
+    <meta name="description" content="AI-powered golf swing analysis">
+    <meta name="format-detection" content="telephone=no">
+
+    <title>Golf Swing Analyzer</title>
+
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="/static/icon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/icon-192.png">
+    <link rel="apple-touch-icon" sizes="167x167" href="/static/icon-192.png">
+
+    <!-- iOS splash screens -->
+    <link rel="apple-touch-startup-image" href="/static/icon-512.png">
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Golf Swing Analyzer</h1>
+            <p class="subtitle">AI-Powered Phase Detection</p>
+        </header>
+
+        <!-- Upload Section -->
+        <section id="upload-section" class="section">
+            <div class="upload-area" id="upload-area">
+                <div class="upload-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 10l-4-4-4 4"/>
+                        <path d="M11 6v12"/>
+                        <rect x="3" y="17" width="18" height="4" rx="2"/>
+                    </svg>
+                </div>
+                <p class="upload-text">Tap to upload video</p>
+                <p class="upload-hint">or drag & drop</p>
+                <input type="file" id="video-input" accept="video/*" capture="environment" hidden>
+            </div>
+
+            <div class="camera-btn-container">
+                <button id="camera-btn" class="secondary-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M23 7l-7 5 7 5V7z"/>
+                        <rect x="1" y="5" width="15" height="14" rx="2"/>
+                    </svg>
+                    Record New
+                </button>
+            </div>
+        </section>
+
+        <!-- Preview Section -->
+        <section id="preview-section" class="section hidden">
+            <div class="video-preview">
+                <video id="video-preview" controls playsinline></video>
+            </div>
+            <div class="btn-group">
+                <button id="analyze-btn" class="primary-btn">
+                    <span class="btn-text">Analyze Swing</span>
+                    <span class="btn-loading hidden">
+                        <span class="spinner"></span>
+                        Analyzing...
+                    </span>
+                </button>
+                <button id="cancel-btn" class="secondary-btn">Cancel</button>
+            </div>
+        </section>
+
+        <!-- Loading Section -->
+        <section id="loading-section" class="section hidden">
+            <div class="loading-container">
+                <div class="loading-spinner"></div>
+                <p class="loading-text">Analyzing your swing...</p>
+                <p class="loading-subtext">Detecting phases with AI</p>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section id="results-section" class="section hidden">
+            <!-- Summary Card -->
+            <div class="summary-card">
+                <div class="score-circle">
+                    <span id="average-score">0</span>
+                </div>
+                <div class="summary-text">
+                    <p class="score-label">Average Score</p>
+                    <p id="detection-method" class="detection-method">Pose-based detection</p>
+                </div>
+            </div>
+
+            <!-- Phase Carousel -->
+            <div class="phase-carousel">
+                <div class="carousel-header">
+                    <button id="prev-phase" class="nav-btn" disabled>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 18l-6-6 6-6"/>
+                        </svg>
+                    </button>
+                    <h2 id="phase-title" class="phase-title">SETUP</h2>
+                    <button id="next-phase" class="nav-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18l6-6-6-6"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="phase-content" id="phase-content">
+                    <div class="phase-image-container">
+                        <img id="phase-image" src="" alt="Phase frame" class="phase-image">
+                    </div>
+
+                    <div class="phase-score">
+                        <span class="score-badge" id="phase-score-badge">0</span>
+                        <span class="rating-text" id="phase-rating">Excellent</span>
+                    </div>
+
+                    <div class="metrics-grid" id="metrics-grid">
+                        <!-- Metrics will be inserted here -->
+                    </div>
+                </div>
+
+                <!-- Phase Dots -->
+                <div class="phase-dots" id="phase-dots">
+                    <!-- Dots will be inserted here -->
+                </div>
+            </div>
+
+            <!-- New Analysis Button -->
+            <button id="new-analysis-btn" class="primary-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12h14"/>
+                </svg>
+                New Analysis
+            </button>
+        </section>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

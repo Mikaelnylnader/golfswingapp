@@ -1,0 +1,97 @@
+{
+  "metadata": {
+    "source": "Compiled from PGA Tour swing analysis studies",
+    "swing_type": "driver",
+    "camera_angle": "down_the_line",
+    "units": {
+      "angles": "degrees",
+      "positions": "relative_to_body"
+    }
+  },
+  "phases": {
+    "address": {
+      "spine_angle": 35,
+      "spine_tilt": 5,
+      "knee_flex": 25,
+      "hip_rotation": 0,
+      "shoulder_rotation": 0,
+      "arm_hang": "vertical",
+      "head_position": "behind_ball",
+      "weight_distribution": "50-50",
+      "notes": "Athletic posture, arms hanging naturally"
+    },
+    "takeaway": {
+      "spine_angle": 35,
+      "spine_tilt": 5,
+      "knee_flex": 25,
+      "hip_rotation": 15,
+      "shoulder_rotation": 30,
+      "club_shaft_angle": 0,
+      "head_position": "stable",
+      "weight_distribution": "55-45_trail",
+      "notes": "One-piece takeaway, club parallel to ground"
+    },
+    "top": {
+      "spine_angle": 35,
+      "spine_tilt": 10,
+      "knee_flex": 25,
+      "hip_rotation": 45,
+      "shoulder_rotation": 90,
+      "left_arm_angle": 180,
+      "wrist_hinge": 90,
+      "head_position": "stable",
+      "weight_distribution": "80-20_trail",
+      "notes": "Full shoulder turn, maintained spine angle"
+    },
+    "downswing": {
+      "spine_angle": 35,
+      "spine_tilt": 15,
+      "knee_flex": 30,
+      "hip_rotation": 25,
+      "shoulder_rotation": 60,
+      "lag_angle": 90,
+      "head_position": "stable_behind_ball",
+      "weight_distribution": "60-40_lead",
+      "notes": "Hips leading, maintaining lag"
+    },
+    "impact": {
+      "spine_angle": 30,
+      "spine_tilt": 20,
+      "knee_flex": 20,
+      "hip_rotation": 40,
+      "shoulder_rotation": 30,
+      "shaft_lean": 5,
+      "head_position": "behind_ball",
+      "weight_distribution": "80-20_lead",
+      "notes": "Hips open, hands ahead of ball"
+    },
+    "follow_through": {
+      "spine_angle": 25,
+      "spine_tilt": 25,
+      "knee_flex": 15,
+      "hip_rotation": 60,
+      "shoulder_rotation": 60,
+      "arm_extension": "full",
+      "head_position": "releasing",
+      "weight_distribution": "90-10_lead",
+      "notes": "Full extension, belt buckle toward target"
+    },
+    "finish": {
+      "spine_angle": 15,
+      "spine_tilt": 30,
+      "knee_flex": 10,
+      "hip_rotation": 90,
+      "shoulder_rotation": 100,
+      "balance": "stable",
+      "head_position": "facing_target",
+      "weight_distribution": "95-5_lead",
+      "notes": "Balanced finish, facing target"
+    }
+  },
+  "tolerance": {
+    "excellent": 5,
+    "good": 10,
+    "needs_work": 15,
+    "significant_deviation": 20
+  }
+}

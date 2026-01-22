@@ -1,0 +1,40 @@
+# Environment
+.env
+
+# Credentials
+credentials.json
+token.json
+
+# Temporary files (intermediates)
+.tmp/*
+!.tmp/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models (downloaded at runtime - 30MB)
+execution/pose_landmarker.task
+
+# API temp files
+api/.tmp/
+
+# Large video files
+*.mp4
+*.mov
+*.avi
+*.webm

@@ -1,0 +1,21 @@
+{
+  "appId": "com.swinganalyzer.app",
+  "appName": "Golf Swing Analyzer",
+  "webDir": "static",
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "https"
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "allowsLinkPreview": false,
+    "scrollEnabled": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#0f0f1a",
+      "showSpinner": false
+    }
+  }
+}
